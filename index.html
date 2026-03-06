@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>responsive blog section</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="" width=device-width,initial-scale=1.0>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="row">
+            <div class="header">
+                <h1>All Blogs</h1>
+                <p>A text blog is an online journal or informational website that primarily uses written content to
+                    communicate ideas, share knowledge, and express opinions.
+                </p>
+            </div>
+            <div class="content">
+                <div class="card">
+                    <img src="img_card.jpeg" alt="">
+                    <h4>Beautiful Scenery</h4>
+                    <p>
+                        Beautiful scenery refers to visually stunning natural environments, such as majestic mountains,
+                        serene oceans, lush forests, or picturesque landscapes, evoking feelings of awe, tranquility,
+                        and connection to nature.
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="images (1).jpeg" alt="">
+                    <h4>Morning Walking</h4>
+                    <p>Morning walking is a leisurely or brisk stroll taken during the morning hours, typically
+                        outdoors, to enjoy nature's beauty, exercise, clear one's mind, boost mood, and set a positive
+                        tone for the day.
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="img_card3.jpeg" alt="">
+                    <h4>Technology </h4>
+                    <p>Technology encompasses the application of scientific knowledge for practical purposes, especially
+                        in electronic devices, software, digital tools, and innovative solutions, enhancing daily life,
+                        productivity, communication, and entertainment experiences.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- Main content -->
+    <main id="blogContainer">
+        <!-- Existing Blog Posts -->
+        <div class="post" id="post">
+            <h2 class="post-title">Blog title: ....</h2>
+            <p class="post-date">Date: 00/00/0000</p>
+            <p class="post-excerpt">Your blog...</p>
+        </div>
+
+    </main>
+
+    <a href="#title" class="btn-box">Add Blog</a>
+
+    <section class="contact" id="contact">
+        <div class="contact-text">
+            <h2>Write<span>Blog</span></h2>
+
+            <p>Start by choosing a topic you're passionate about and that resonates with your target readers.
+                Break down your ideas into clear, organized sections with an introduction, body, and conclusion. Use a
+                conversational tone to keep readers interested, and add value with unique insights, examples, or
+                practical tips.</p>
+        </div>
+
+        <div class="contact-form">
+            <form id="myForm">
+                <input type="textarea" id="title" placeholder="Blog Title" required>
+                <input type="date" id="date" placeholder="Date" required>
+                <textarea name="textarea" id="message" placeholder="Write Blog ..." required></textarea>
+                <input type="submit" value="Add Blog" class="send" onclick="addBlogPost();">
+            </form>
+        </div>
+    </section>
+
+
+    <!-- JavaScript for adding blog posts -->
+    <script>
+        function addBlogPost() {
+            // Get values from form
+            const title = document.getElementById("title").value;
+            const date = document.getElementById("date").value;
+            const content = document.getElementById("message").value;
+
+            if (!title || !date || !content) {
+                alert("Please fill out all fields");
+                return;
+            }
+
+            // Create new blog post element
+            const post = document.createElement("div");
+            post.classList.add("post");
+            post.innerHTML = `
+            <h2 class="post-title"> ${title}</h2>
+            <p class="post-date">Published on: ${date}</p>
+            <p class="post-excerpt"> ${content}...</p>
+             `;
+            //  Add post to blog container
+            document.getElementById("blogContainer").appendChild(post);
+
+            // Clear form fields
+            document.getElementById("title").value = "";
+            document.getElementById("date").value = "";
+            document.getElementById("message").value = "";
+
+            alert("Blog post added successfully!");
+            document.getElementById("post").scrollIntoView({behavior:"smooth"});
+        }
+    </script>
+</body>
+
+</html>

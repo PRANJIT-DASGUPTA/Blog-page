@@ -1,0 +1,92 @@
+*html*
+1. <html> - Root element of an HTML document.
+
+2. <head> - Container for metadata about the document.
+
+3. <title> - Specifies the title of the document.
+
+4. <link> - Establishes a relationship between the document and an external resource.
+
+5. <body> - Contains the visible content of the HTML document.
+
+6. <div> - Generic container element for grouping content.
+
+7. <img> - Embeds an image into the document.
+
+8. <a> - Creates a hyperlink to another webpage, email, or resource.
+ 
+
+*css*
+Here are definitions for each CSS property:
+
+Layout and Spacing
+
+1. margin: Space between an element and its surrounding elements.
+2. padding: Space between an element's content and its border.
+3. box-sizing: Defines how width and height are calculated (content-box or border-box).
+4. width and height: Set the dimensions of an element.
+5. gap: Sets the gap between grid or flex items.
+
+Typography
+
+1. font-family: Specifies the font family for text.
+2. font-size: Sets the font size.
+3. line-height: Sets the line height.
+4. letter-spacing: Sets the spacing between letters.
+5. text-decoration: Sets the text decoration (underline, overline, etc.).
+6. font-weight: Sets the font weight (bold, normal, etc.).
+
+Color and Background
+
+1. background-color: Sets the background color.
+2. color: Sets the text color.
+
+Alignment and Positioning
+
+1. text-align: Aligns the inline content of an element (e.g., left, right, center, justify).
+2. justify-content: Aligns and distributes items along the main axis of a flex container or grid container.
+3. align-items: Aligns flex items vertically.Aligns items along the cross axis (perpendicular to the main axis) in a flex or grid container.
+4. position: Specifies the positioning method for an element (e.g., static, relative, absolute, fixed, sticky).
+
+Display and Visibility
+
+1. display: Sets the display type (block, inline, flex, etc.).
+
+
+Border and Shadow
+
+1. border-radius: Sets the border radius.
+2. box-shadow: Adds a shadow to an element.
+
+
+
+Grid
+
+1. grid-template-columns: Defines the number and size of columns in a grid layout.
+
+Other
+
+1. outline: Specifies a line drawn around an element, outside of its border, typically for focus or accessibility purposes.
+
+
+
+*java script*
+
+1  <script>:   Encloses JavaScript code within an HTML document.
+2  function:   Defines a reusable block of code that can be executed when called.
+3  document.getElementById():   Selects an HTML element by its unique id attribute.
+4  .value:     Retrieves or sets the value of a form input element.
+5  document.createElement("div"):    Creates a new HTML <div> element in JavaScript.
+6  .classList.add("post"):    Adds a CSS class (post) to an element to style or identify it.
+7  `template literals`:   Allows embedding expressions and variables in strings using ${} syntax.
+8  .innerHTML:      Sets or retrieves the HTML content inside an element.
+9  .appendChild():   Adds a specified element as a child to another element, displaying it in the HTML structure.
+10 .alert(): Displays a popup alert with a specified message to the user.
+11 const:   Declares a constant variable in JavaScript, meaning its value cannot be reassigned after its initial assignment.
+12 let:     Declares a block-scoped variable that can be reassigned a new value.
+13  .classList.add("post"):  Adds a specified CSS class (in this case, "post") to an element's classList.
+14  .innerHTML: A property of HTML elements that gets or sets the HTML content within an element.
+
+15  document.getElementById("post").scrollIntoView({behavior:"smooth"}); :
+
+
